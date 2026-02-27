@@ -2,8 +2,8 @@ const Joi = require('joi')
 
 const validateTodoPatch = (req, res, next) => {
     const schema = Joi.object({
-        task : Joi.string().min(3).max(100).required(),
-        completed : Joi.boolean()
+        task : Joi.string().min(3).max(100).optional(),
+        completed : Joi.boolean().optional()
     })
     .min(1)
 
